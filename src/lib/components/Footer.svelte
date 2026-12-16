@@ -1,4 +1,4 @@
-﻿<script>
+<script>
 	import logo from "$lib/images/logo.png";
 	import facebookIcon from "$lib/images/logo.png";
 	import twitterIcon from "$lib/images/logo.png";
@@ -14,7 +14,9 @@
 		</div> -->
 		<div class="footer-social">
 			<a
-				href="https://github.com/KlinsBt/open-translation-client"
+				href="https://github.com/rupeshsingh011/Open-TLC.git"
+				target="_blank"
+				rel="noreferrer"
 				aria-label="Github"
 			>
 				<img src={github} alt="Github" />

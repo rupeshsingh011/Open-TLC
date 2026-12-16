@@ -404,7 +404,7 @@
 					</p>
 				</div>
 				<a
-					href="https://github.com/KlinsBt/open-translation-client"
+					href="https://github.com/rupeshsingh011/Open-TLC.git"
 					target="_blank"
 					rel="noreferrer">Visit the GitHub project →</a
 				>
